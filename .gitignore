@@ -1,6 +1,9 @@
-# secrets
+# secrets - never commit keys or passwords
 *.env
+.env
 api_key.txt
+# large source file (download from StatCan, see data/README.md)
+data/raw/lfsa000b21a_e.zip
 # notebook / OS clutter
 .ipynb_checkpoints/
 __pycache__/
